@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Side Pad — 時計・天気・カレンダー・Spotify・音量ミキサー・システム監視を1ページにまとめたWindows向け個人用ダッシュボードアプリ。ホームページとプライバシーポリシー。" />
+<link rel="icon" href="data:," />
+<title>プライバシーポリシー | Side Pad</title>
+<style>
+  :root{
+    --bg:#f4f5f7; --surface:#ffffff; --surface-2:#eceef2;
+    --ink:#171a20; --ink-2:#4b5261; --ink-3:#767e8d;
+    --line:#dde1e8; --accent:#c77400; --accent-soft:#fdf0dd;
+    --nav-bg:rgba(244,245,247,.88);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#101216; --surface:#191c22; --surface-2:#21252e;
+      --ink:#eceef2; --ink-2:#b6bcc8; --ink-3:#8a92a1;
+      --line:#2a2f39; --accent:#f5a623; --accent-soft:#2b2110;
+      --nav-bg:rgba(16,18,22,.88);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic UI","Yu Gothic",Meiryo,system-ui,sans-serif;
+    line-height:1.85; font-size:16px; -webkit-font-smoothing:antialiased;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  a{color:var(--accent)}
+  .wrap{max-width:780px;margin:0 auto;padding:0 22px}
+
+  nav{
+    position:sticky; top:0; z-index:10; background:var(--nav-bg);
+    backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  nav .wrap{display:flex;align-items:center;gap:6px;min-height:54px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+  nav .brand{font-weight:700;letter-spacing:.02em;margin-right:auto;font-size:17px;color:var(--ink);text-decoration:none;padding:6px 2px}
+  nav .brand span{color:var(--accent)}
+  nav a.link{color:var(--ink-2);text-decoration:none;font-size:14px;padding:8px 10px;border-radius:8px;min-height:36px;display:inline-flex;align-items:center}
+  nav a.link:hover{background:var(--surface-2);color:var(--ink)}
+
+  header.hero{padding:64px 0 8px}
+  .kicker{font-size:13px;color:var(--accent);font-weight:700;letter-spacing:.14em;margin:0 0 10px}
+  h1{font-size:clamp(40px,8vw,58px);line-height:1.15;margin:0 0 18px;letter-spacing:.01em}
+  .lead{font-size:18px;color:var(--ink-2);margin:0 0 8px;max-width:36em}
+  .lead strong{color:var(--ink)}
+
+  section{padding:36px 0 4px;scroll-margin-top:70px}
+  h2{font-size:26px;margin:0 0 6px;line-height:1.4}
+  h2 .no{color:var(--accent);font-size:15px;display:block;letter-spacing:.12em;margin-bottom:4px}
+  h3{font-size:17px;margin:30px 0 4px}
+  p{margin:10px 0;color:var(--ink-2)}
+  p strong, li strong{color:var(--ink)}
+  ul{margin:10px 0;padding-left:1.3em;color:var(--ink-2)}
+  li{margin:6px 0}
+
+  .features{margin:26px 0 6px;border-top:1px solid var(--line)}
+  .feature{display:grid;grid-template-columns:150px 1fr;gap:8px 20px;padding:15px 2px;border-bottom:1px solid var(--line)}
+  .feature dt{font-weight:700;color:var(--ink)}
+  .feature dd{margin:0;color:var(--ink-2)}
+  @media (max-width:560px){
+    .feature{grid-template-columns:1fr;gap:2px;padding:13px 2px}
+    header.hero{padding-top:44px}
+  }
+
+  .callout{
+    background:var(--accent-soft);border:1px solid var(--line);border-radius:14px;
+    padding:20px 22px;margin:24px 0 6px;
+  }
+  .callout p{margin:6px 0}
+  .callout .t{font-weight:700;color:var(--ink);margin-top:0}
+
+  .policy-head{border-top:2px solid var(--ink);margin-top:56px;padding-top:40px}
+  .meta{font-size:14px;color:var(--ink-3);margin:4px 0 0}
+
+  footer{margin-top:64px;border-top:1px solid var(--line);padding:28px 0 44px}
+  footer p{font-size:14px;color:var(--ink-3);margin:4px 0}
+</style>
+</head>
+<body>
+
+<nav aria-label="ページ内案内">
+  <div class="wrap">
+    <a class="brand" href="#top">Side<span> Pad</span></a>
+    <a class="link" href="#about">概要</a>
+    <a class="link" href="#google-calendar">Googleカレンダー連携</a>
+    <a class="link" href="privacy.html">プライバシーポリシー</a>
+  </div>
+</nav>
+
+<main class="wrap" id="top">
+
+  <header class="hero">
+    <p class="kicker">WINDOWS デスクトップアプリ</p>
+    <h1>Side Pad</h1>
+    <p class="lead">時計・天気・カレンダー・Spotify・音量ミキサー・システム監視を<strong>1ページにまとめた、Windows向けの個人用ダッシュボードアプリ</strong>です。デスクトップに常駐させて、日常の情報をひと目で確認し、その場で操作できるように作られています。</p>
+  </header>
+
+  <section id="about" aria-labelledby="about-h">
+    <h2 id="about-h"><span class="no">ABOUT</span>アプリの概要</h2>
+    <p>Side Padは、個人利用を目的としたデスクトップアプリです。次の情報を1つの画面に表示します。</p>
+    <dl class="features">
+      <div class="feature"><dt>時計</dt><dd>現在の日時を大きく表示します。</dd></div>
+      <div class="feature"><dt>天気</dt><dd>設定した地点の現在の天気と週間予報を表示します。</dd></div>
+      <div class="feature"><dt>カレンダー</dt><dd>月カレンダーと予定を表示し、予定の追加・変更・削除ができます。</dd></div>
+      <div class="feature"><dt>Spotify</dt><dd>再生中の曲の表示と、再生・一時停止・曲送りの操作ができます。</dd></div>
+      <div class="feature"><dt>音量ミキサー</dt><dd>出力デバイスの切り替えと、アプリごとの音量調整ができます。</dd></div>
+      <div class="feature"><dt>システム監視</dt><dd>CPU・GPU・メモリ・ネットワークの使用状況や温度を表示します。</dd></div>
+    </dl>
+  </section>
+
+  <section id="google-calendar" aria-labelledby="gc-h">
+    <h2 id="gc-h"><span class="no">GOOGLE CALENDAR</span>Googleカレンダー連携について</h2>
+    <p>Side Padは、<strong>ユーザーが許可した場合に</strong>、Google Calendar APIを使用してGoogleカレンダーと連携します。</p>
+    <p>連携すると、ユーザーの<strong>メインカレンダーの予定をアプリ画面に表示</strong>できるほか、アプリ上での操作によって<strong>予定の追加・変更・削除</strong>を行い、その内容をGoogleカレンダーへ反映できます。</p>
+    <div class="callout">
+      <p class="t">連携は任意です</p>
+      <p>Googleカレンダーとの連携は、ユーザーがアプリの設定から接続し、Googleの許可画面で同意した場合にのみ有効になります。連携しなくても、時計・天気・Spotify・音量ミキサー・システム監視などの機能は利用できます。連携はいつでも解除できます（詳しくは下記のプライバシーポリシーをご覧ください）。</p>
+    </div>
+  </section>
+
+  <section id="privacy" class="policy-head" aria-labelledby="privacy-h">
+    <h2 id="privacy-h"><span class="no">PRIVACY POLICY</span>プライバシーポリシー</h2>
+    <p class="meta">制定日：2026年12月16日</p>
+    <p>本ポリシーは、Windows向けデスクトップアプリ「Side Pad」（以下「本アプリ」）における情報の取り扱いについて定めるものです。</p>
+
+    <h3>1. サーバーを持たない個人用アプリです</h3>
+    <p>本アプリは個人利用のデスクトップアプリであり、<strong>開発者が運営するサーバーは存在しません</strong>。本アプリの利用にあたって、ユーザーのデータが開発者の管理するサーバーへ集められることはありません。</p>
+
+    <h3>2. Googleカレンダーのデータの取り扱い</h3>
+    <p>Googleカレンダーのデータは、<strong>ユーザーのPC上の本アプリからGoogleのAPIへ直接アクセスして取得・更新</strong>されます。取得したデータが、開発者や第三者のサーバーへ送信されたり、保存されたりすることはありません。</p>
+    <p>取得したカレンダーデータは、次の目的にのみ使用します。</p>
+    <ul>
+      <li>本アプリの画面への予定の表示</li>
+      <li>ユーザーがアプリ上で操作した予定の追加・変更・削除をGoogleカレンダーへ反映すること</li>
+    </ul>
+    <p>これ以外の目的でカレンダーデータを使用することはありません。</p>
+
+    <h3>3. 認証情報の保存</h3>
+    <p>Googleカレンダー連携に使うOAuthの認証情報（アクセストークン、リフレッシュトークン）は、<strong>ユーザーのPC内に暗号化して保存</strong>されます。開発者や第三者へ送信されることはありません。</p>
+
+    <h3>4. 第三者への提供・販売</h3>
+    <p>本アプリが取得したデータを<strong>第三者へ提供・販売することはありません</strong>。広告やマーケティングの目的でデータを使用することもありません。</p>
+
+    <h3>5. 連携の解除</h3>
+    <p>Googleカレンダーとの連携は、<strong>いつでも本アプリの設定から解除</strong>できます。また、Googleアカウントのアクセス権限ページからも、本アプリへのアクセス許可を取り消すことができます。解除後は、本アプリからGoogleカレンダーへアクセスすることはありません。</p>
+
+    <h3>6. 天気情報の取得について</h3>
+    <p>天気情報を取得するため、ユーザーが設定した地点の<strong>緯度・経度をOpen-Meteoへ送信</strong>します。送信するのは天気予報の取得に必要な地点の座標のみで、個人を特定する情報は含まれません。</p>
+
+    <h3>7. 本ポリシーの改定</h3>
+    <p>本ポリシーを改定する場合は、<strong>このページで告知</strong>します。改定後のポリシーは、このページに掲載した時点から適用されます。</p>
+
+    <h3>8. お問い合わせ</h3>
+    <p>本アプリや本ポリシーに関するお問い合わせは、アプリの配布元へお問い合わせください。</p>
+  </section>
+
+  <footer>
+    <p>Side Pad — Windows向け個人用ダッシュボードアプリ</p>
+    <p>お問い合わせは、アプリの配布元へお問い合わせください。</p>
+  </footer>
+
+</main>
+<script>if(!location.hash){location.hash="privacy";}</script>
+</body>
+</html>
