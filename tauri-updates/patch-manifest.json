@@ -1,41 +1,41 @@
 {
-  "version": "1.2.1",
-  "notes": "タスクマネージャーでmsedgewebview2が過大表示される問題と、全画面時にマウスカーソルが消える問題を修正しました。",
+  "version": "1.2.2",
+  "notes": "起動時の更新確認でエラーダイアログが出る問題を修正し、タスクマネージャーの数値計測を正確化（上限廃止）し、全画面時のカーソル描画を修正しました。",
   "installer": {
-    "fileName": "Side Pad_1.2.1_x64-setup.exe",
-    "sha256": "c16745871bc5296dc27a0814e01ca8a3cb8a483d11079f550ea03d6d24b00061",
-    "size": 5422584,
-    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTh1NEdEOU92M0VEelErRysyMC9SeWdBaGc0dm5TUmhQOGV1eU1OUFNnOVBnV3g3aEdBUWxFTzUxYkZLQWZPaFcyT1VxMDZCOHRLRy95czNTVlFSbXRjSmFIcjBxdFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDg4MjY4CWZpbGU6U2lkZSBQYWRfMS4yLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi4xCkhaVEtZMCtuQVN2alFOaUs0aldabG5qcFRiN0J1MHNYNEcwNEJacVI4bmNFc1NObHBSK292S2lzRDFMRXZ1RlVyZmVLMnJoblh6d2V2VjFTRFpVRkRRPT0K",
+    "fileName": "Side Pad_1.2.2_x64-setup.exe",
+    "sha256": "ef62cbabf97707dbbc0f02d708680aeb2ee1b75d213061fc65737b4ef4891794",
+    "size": 5424995,
+    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTh1NEdEOU92M0QzdFZHUzBZMDRyUGc0WWRsY00xeVZubU81QUp6a1RkcjIzV25ZTGl6V05NdVUwU1g0MnVGMW0yOXJmQ29pNkl5UkRSSW8xeFZnMEwrazFud0k3R0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDg5ODQ5CWZpbGU6U2lkZSBQYWRfMS4yLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi4yCndvdUFLd0o0dGYvdEhaTFpRc3hGMm5lWnpXaWVGYlFZNGZ6bkVZLzI0Qk4veGVBN1p5M2QyaDVwMjR0UXpjcFlVWlMxMUg2MTk2alRIaVdsSFpmbkRnPT0K",
     "parts": [
       {
         "path": "parts/setup.exe.001.b64",
-        "sha256": "c635e48deead7e742493a2643b1f5c119f7dfa3e9c882150c46f2d4913e92116",
+        "sha256": "a3260350316abdb00a525df5de30ac845318975b8fa03c604efc6044eebe7225",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.002.b64",
-        "sha256": "6da5968057638328bbcb6764c16e71ad75ab84da4090bcee925af808fb6bcba0",
+        "sha256": "ed03601026a15f27b8e1e195a3965890cd6410a2319e9f70501cbe86e16cee30",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.003.b64",
-        "sha256": "1a92c7c333ffdda727f929f8aff7d03f14bd72e5bbd6fd64a879c846b1906aa8",
+        "sha256": "2c29e39991f5c3f95f86ccee3491661ca52a98f7530127415df4e55d01c37b06",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.004.b64",
-        "sha256": "8850e3bf625c4153f137b666086448ffda52db5f8d86e248ddfcf06c117708d2",
+        "sha256": "eab45487b67e543b040868e409d9da463438a2085899f2cbf632026cc8060cc3",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.005.b64",
-        "sha256": "109c757d5d3dd37a5dc2e391b25cee91d8beadafefe2d5e05c1df2bfa42f237c",
+        "sha256": "33f8175bc9a69e8329f95b33b26b0e37c4dfc9289bb6bd1d5710fadfdf93f154",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.006.b64",
-        "sha256": "d00544f11dbca15acbe01a2f4639675d8b73ed8b4eef97dd84c0201f64d5bc80",
-        "size": 179704
+        "sha256": "a8da0af5f5c2f8297f22b56913f45ce6a6412720cccd3d1b5cc9d0c5fa2ee0a2",
+        "size": 182115
       }
     ]
   }

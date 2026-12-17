@@ -1,11 +1,11 @@
 {
-  "version": "1.2.1",
-  "notes": "タスクマネージャーでmsedgewebview2が過大表示される問題と、全画面時にマウスカーソルが消える問題を修正しました。",
-  "pub_date": "2026-12-17T06:17:59.838Z",
+  "version": "1.2.2",
+  "notes": "起動時の更新確認でエラーダイアログが出る問題を修正し、タスクマネージャーの数値計測を正確化（上限廃止）し、全画面時のカーソル描画を修正しました。",
+  "pub_date": "2026-12-17T06:44:16.284Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTh1NEdEOU92M0VEelErRysyMC9SeWdBaGc0dm5TUmhQOGV1eU1OUFNnOVBnV3g3aEdBUWxFTzUxYkZLQWZPaFcyT1VxMDZCOHRLRy95czNTVlFSbXRjSmFIcjBxdFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDg4MjY4CWZpbGU6U2lkZSBQYWRfMS4yLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi4xCkhaVEtZMCtuQVN2alFOaUs0aldabG5qcFRiN0J1MHNYNEcwNEJacVI4bmNFc1NObHBSK292S2lzRDFMRXZ1RlVyZmVLMnJoblh6d2V2VjFTRFpVRkRRPT0K",
-      "url": "https://muse.ai/files/1461560177049677/1547694620747706/nglw4eof2dvagq08vtaftmco/Side_Pad_1.2.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTh1NEdEOU92M0QzdFZHUzBZMDRyUGc0WWRsY00xeVZubU81QUp6a1RkcjIzV25ZTGl6V05NdVUwU1g0MnVGMW0yOXJmQ29pNkl5UkRSSW8xeFZnMEwrazFud0k3R0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDg5ODQ5CWZpbGU6U2lkZSBQYWRfMS4yLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi4yCndvdUFLd0o0dGYvdEhaTFpRc3hGMm5lWnpXaWVGYlFZNGZ6bkVZLzI0Qk4veGVBN1p5M2QyaDVwMjR0UXpjcFlVWlMxMUg2MTk2alRIaVdsSFpmbkRnPT0K",
+      "url": "https://muse.ai/files/1461560177049677/943108628795982/vjmm15hb19algaccbri7rd4l/Side_Pad_1.2.2_x64-setup.exe"
     }
   }
 }
