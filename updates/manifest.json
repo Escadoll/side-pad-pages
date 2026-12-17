@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "version": "1.1.0",
+  "publishedAt": "2026-12-17T02:26:50.966Z",
+  "notes": "天気アニメーションの動きを強化し、パッチファイルの自動取得によるアップデートに対応しました。",
+  "minBootstrapVersion": "1.0.0",
+  "totalSize": 3678339,
+  "files": [
+    {
+      "path": "package.json",
+      "sha256": "e64083a91b9710fe4029b4575a4bfffe8a50fd56db452fd04014bed9111aff78",
+      "size": 402,
+      "url": "files/package.json.b64"
+    },
+    {
+      "path": "src/assets/icon.png",
+      "sha256": "b63e5eddc130d89cb2ec6ab152e17e5091251bc99febca67273ed4b6d9d6eb56",
+      "size": 110507,
+      "url": "files/src/assets/icon.png.b64"
+    },
+    {
+      "path": "src/audio.js",
+      "sha256": "64ce9c44fb967327b39ec9fcf3147d0c5ab75840730f869787dd73c5ebd2c237",
+      "size": 20412,
+      "url": "files/src/audio.js.b64"
+    },
+    {
+      "path": "src/autolaunch.js",
+      "sha256": "5edaa98d76e4ffcc4253a026cbffb49351413dd83326e156274ba3c92416ac16",
+      "size": 5494,
+      "url": "files/src/autolaunch.js.b64"
+    },
+    {
+      "path": "src/calendar.js",
+      "sha256": "037e88a9cd743c492b62e652c1d3b3a348456e93c2bad09c8693ff5154232b2c",
+      "size": 7696,
+      "url": "files/src/calendar.js.b64"
+    },
+    {
+      "path": "src/cputemp.js",
+      "sha256": "7aba407092da7d6cf79c1f53af40cdbef8b00987a1d9cccf8aa201f18b350065",
+      "size": 56176,
+      "url": "files/src/cputemp.js.b64"
+    },
+    {
+      "path": "src/google-oauth-client.js",
+      "sha256": "41ba1f7c5eda9cde3cdfcd5c23960184114e80591cab6baa959ce9b945a488af",
+      "size": 776,
+      "url": "files/src/google-oauth-client.js.b64"
+    },
+    {
+      "path": "src/helper/AudioHelper.cs",
+      "sha256": "47761e21a536a0ab44ae48397d62d3cca257839b481ac4cebae2e079009622fe",
+      "size": 52312,
+      "url": "files/src/helper/AudioHelper.cs.b64"
+    },
+    {
+      "path": "src/helper/CpuTempHelper.cs",
+      "sha256": "c0f56e35e3440f002da305325a44cb826f3365013b7314f08df12be2463691e2",
+      "size": 22503,
+      "url": "files/src/helper/CpuTempHelper.cs.b64"
+    },
+    {
+      "path": "src/helper/lib/BlackSharp.Core.dll",
+      "sha256": "cafb93afcc8d8a367e21f619673d05c06887d8964867fed1371f02ded1cd3e23",
+      "size": 32768,
+      "url": "files/src/helper/lib/BlackSharp.Core.dll.b64"
+    },
+    {
+      "path": "src/helper/lib/DiskInfoToolkit.dll",
+      "sha256": "1acbf51b3c10c51c986cf43021680d34a2e38d9a5ba652bcfa9a1b5f7fc09800",
+      "size": 903680,
+      "url": "files/src/helper/lib/DiskInfoToolkit.dll.b64"
+    },
+    {
+      "path": "src/helper/lib/HidSharp.dll",
+      "sha256": "79f2bc8ddff102e6dbede84b2c211a3aea2ed675bf762fa0f02ecb65f61ee812",
+      "size": 239616,
+      "url": "files/src/helper/lib/HidSharp.dll.b64"
+    },
+    {
+      "path": "src/helper/lib/LibreHardwareMonitorLib.dll",
+      "sha256": "6ebc194316536ba61af5be24508ad9fcbb2ecc685e716c12e787c79530f66bf0",
+      "size": 1203200,
+      "url": "files/src/helper/lib/LibreHardwareMonitorLib.dll.b64"
+    },
+    {
+      "path": "src/helper/lib/LICENSE-MPL-2.0.txt",
+      "sha256": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85",
+      "size": 16726,
+      "url": "files/src/helper/lib/LICENSE-MPL-2.0.txt.b64"
+    },
+    {
+      "path": "src/helper/lib/RAMSPDToolkit-NDD.dll",
+      "sha256": "b6882354c7c8ec186617e421507743dbfae09c5c1fc24cef76a1d0c0c26651de",
+      "size": 233472,
+      "url": "files/src/helper/lib/RAMSPDToolkit-NDD.dll.b64"
+    },
+    {
+      "path": "src/helper/lib/System.Buffers.dll",
+      "sha256": "2d78d770c9cb997199154ae8c018b9f1d1efbc86729f7264dde6dbad2a12cac3",
+      "size": 23816,
+      "url": "files/src/helper/lib/System.Buffers.dll.b64"
+    },
+    {
+      "path": "src/helper/lib/System.Memory.dll",
+      "sha256": "d5e8e4866f9cfa66f7765660f84b210198893e55335487afe5ebda342c0e913d",
+      "size": 145200,
+      "url": "files/src/helper/lib/System.Memory.dll.b64"
+    },
+    {
+      "path": "src/helper/lib/System.Numerics.Vectors.dll",
+      "sha256": "20c2fa81b8c70d651099d762954f285fd4f942e63b2d7217c145dab8d4b2f4c9",
+      "size": 110344,
+      "url": "files/src/helper/lib/System.Numerics.Vectors.dll.b64"
+    },
+    {
+      "path": "src/helper/lib/System.Runtime.CompilerServices.Unsafe.dll",
+      "sha256": "08cbd7278b66f1e68425a82d4b97181a4130d93e3dd91831407aba7212ccdacf",
+      "size": 19256,
+      "url": "files/src/helper/lib/System.Runtime.CompilerServices.Unsafe.dll.b64"
+    },
+    {
+      "path": "src/helper/lib/System.Threading.AccessControl.dll",
+      "sha256": "5e3a3902f04f840c0fc1f9c2f249f804f6cfdf7901b2e06778bc2a4603ae4694",
+      "size": 34568,
+      "url": "files/src/helper/lib/System.Threading.AccessControl.dll.b64"
+    },
+    {
+      "path": "src/helper/lib/THIRD-PARTY-NOTICES.txt",
+      "sha256": "8fc238e9fb74e924765b362c8b4f0b067b5e222ad7f055cdd92187cc13bd4f56",
+      "size": 3691,
+      "url": "files/src/helper/lib/THIRD-PARTY-NOTICES.txt.b64"
+    },
+    {
+      "path": "src/ical.js",
+      "sha256": "b81fdd83b3e1233e8b26a7cb32e2fe95c1dc1018b18e868bdc34bfc7b5643eea",
+      "size": 5797,
+      "url": "files/src/ical.js.b64"
+    },
+    {
+      "path": "src/index.html",
+      "sha256": "7bb15af5b0d7fb5927c6cd6440dc04716f4fe7bc53827e8316f3203637a4a2ab",
+      "size": 18151,
+      "url": "files/src/index.html.b64"
+    },
+    {
+      "path": "src/launcher.js",
+      "sha256": "ecdf0f64548d32d563d68cfa4c898a2fab7068f159a03b31d645a0dc7f21fb51",
+      "size": 26215,
+      "url": "files/src/launcher.js.b64"
+    },
+    {
+      "path": "src/main.js",
+      "sha256": "b418b793c8c64ce7c2223fcb7dcd400ac96e5ba3c99e53aa62ba5d174786b64e",
+      "size": 40789,
+      "url": "files/src/main.js.b64"
+    },
+    {
+      "path": "src/preload.js",
+      "sha256": "0901945bc435ea28f70dc1ce06355f8f069bf3f610be286541d8e58354981481",
+      "size": 3448,
+      "url": "files/src/preload.js.b64"
+    },
+    {
+      "path": "src/renderer.js",
+      "sha256": "afc605a130653ae1ddf480bd018a66dd99486415504fecf48171f66c1182b274",
+      "size": 156061,
+      "url": "files/src/renderer.js.b64"
+    },
+    {
+      "path": "src/spotify.js",
+      "sha256": "779c25f72d13b6a49e3a4f11893d8de15531c449c1fbbf7702d653061c6d1647",
+      "size": 17396,
+      "url": "files/src/spotify.js.b64"
+    },
+    {
+      "path": "src/styles.css",
+      "sha256": "08376116fa01d97895a2f0c626faef3ac11b405bb2bffc34db5c10035506b97e",
+      "size": 113618,
+      "url": "files/src/styles.css.b64"
+    },
+    {
+      "path": "src/system.js",
+      "sha256": "b3508bcf1de0911430c8db8e7134cdb8844a20d5d3647f1994798a33210e6c9b",
+      "size": 26335,
+      "url": "files/src/system.js.b64"
+    },
+    {
+      "path": "src/tasks.js",
+      "sha256": "2315f0c29fed070c0950ebd41ea7a08d75de31dd79392cd416a764a2e2dd4974",
+      "size": 10689,
+      "url": "files/src/tasks.js.b64"
+    },
+    {
+      "path": "src/updater.js",
+      "sha256": "b30730d2431820713bb6a838698007591efdbf587cfbae0d77ec7f78522673b2",
+      "size": 17225,
+      "url": "files/src/updater.js.b64"
+    }
+  ]
+}
