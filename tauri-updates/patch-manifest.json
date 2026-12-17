@@ -1,0 +1,42 @@
+{
+  "version": "1.2.1",
+  "notes": "タスクマネージャーでmsedgewebview2が過大表示される問題と、全画面時にマウスカーソルが消える問題を修正しました。",
+  "installer": {
+    "fileName": "Side Pad_1.2.1_x64-setup.exe",
+    "sha256": "c16745871bc5296dc27a0814e01ca8a3cb8a483d11079f550ea03d6d24b00061",
+    "size": 5422584,
+    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTh1NEdEOU92M0VEelErRysyMC9SeWdBaGc0dm5TUmhQOGV1eU1OUFNnOVBnV3g3aEdBUWxFTzUxYkZLQWZPaFcyT1VxMDZCOHRLRy95czNTVlFSbXRjSmFIcjBxdFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDg4MjY4CWZpbGU6U2lkZSBQYWRfMS4yLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi4xCkhaVEtZMCtuQVN2alFOaUs0aldabG5qcFRiN0J1MHNYNEcwNEJacVI4bmNFc1NObHBSK292S2lzRDFMRXZ1RlVyZmVLMnJoblh6d2V2VjFTRFpVRkRRPT0K",
+    "parts": [
+      {
+        "path": "parts/setup.exe.001.b64",
+        "sha256": "c635e48deead7e742493a2643b1f5c119f7dfa3e9c882150c46f2d4913e92116",
+        "size": 1048576
+      },
+      {
+        "path": "parts/setup.exe.002.b64",
+        "sha256": "6da5968057638328bbcb6764c16e71ad75ab84da4090bcee925af808fb6bcba0",
+        "size": 1048576
+      },
+      {
+        "path": "parts/setup.exe.003.b64",
+        "sha256": "1a92c7c333ffdda727f929f8aff7d03f14bd72e5bbd6fd64a879c846b1906aa8",
+        "size": 1048576
+      },
+      {
+        "path": "parts/setup.exe.004.b64",
+        "sha256": "8850e3bf625c4153f137b666086448ffda52db5f8d86e248ddfcf06c117708d2",
+        "size": 1048576
+      },
+      {
+        "path": "parts/setup.exe.005.b64",
+        "sha256": "109c757d5d3dd37a5dc2e391b25cee91d8beadafefe2d5e05c1df2bfa42f237c",
+        "size": 1048576
+      },
+      {
+        "path": "parts/setup.exe.006.b64",
+        "sha256": "d00544f11dbca15acbe01a2f4639675d8b73ed8b4eef97dd84c0201f64d5bc80",
+        "size": 179704
+      }
+    ]
+  }
+}
