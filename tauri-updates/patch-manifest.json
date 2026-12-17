@@ -1,41 +1,41 @@
 {
-  "version": "1.2.8",
-  "notes": "全画面でマウスカーソルが止まって見える問題への対策として、全画面の高さをモニターより1px高くする方式を既定にしました。設定画面で全画面の方式も切り替えられます。",
+  "version": "1.2.9",
+  "notes": "全画面カーソル対策として描画方式の既定を互換（DirectComposition無効化）にし、設定で切り替えられるようにしました。全画面の方式に最大化のまま全面・下端8px空ける・位置を2pxずらすを追加しました。",
   "installer": {
-    "fileName": "Side Pad_1.2.8_x64-setup.exe",
-    "sha256": "a559e799c1922ed2b262af296f4b2abf3b2c09a1ebd76b03469766604982d786",
-    "size": 5508829,
-    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTh1NEdEOU92M0U3dUw5WXN6Nk5jY2U5TytJVDhZTGFLamJ2aHBXVVZoNlQ0bTcwSDZNZVEzSTkxSFE4eUFod2p4OW1lc09qbmJ0emhkVkE2WFM0dTdCZlVVQ1RIMkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTA0NzEwCWZpbGU6U2lkZSBQYWRfMS4yLjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi44Cmxra2YyTDVrZ21oMUFkYUlZWms0b09oQ2tWdFZwVFlsaDBNS1V2dXVOOElMTkRqN2lrNjdFVzhrREFoVVQ4R0ZNSnhYMmgvZTREUWV0NXpldFFIK0JRPT0K",
+    "fileName": "Side Pad_1.2.9_x64-setup.exe",
+    "sha256": "ddca3a434ac09e913d43f4982b6f81e474d18bbe185398c0759a81da7771c434",
+    "size": 5513434,
+    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTh1NEdEOU92M0xiV1AxM25MeStxOWdlUG5PSnMwM3pQeDl4S2plRzgzTFc3SWJRT3k2RXBlNmVGWGhxOFJ0VXdCMHQ1akNPOGRUT3g0alJCNExuQWd6VUU3MGJ0ZWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTA2NTkyCWZpbGU6U2lkZSBQYWRfMS4yLjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi45Cm9KV09HZzVsSXprbWNSK29xZ2MzSHMvL0thamJYWnp3by9IeTl3aFNqYnRFRWZmV3UrR2tUYTZaem16Z3NVK2lHZS9lSDBCUk9RdDRMeEdpNTcrTERRPT0K",
     "parts": [
       {
         "path": "parts/setup.exe.001.b64",
-        "sha256": "4c71fe093bb661ef80d810ee7745f71a54915f6194eed12b3fc0cdf5866a1163",
+        "sha256": "b0f654e16ace07cc4a05652a4eac96f2fc10b80e1d30ea90f564717c1fc14542",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.002.b64",
-        "sha256": "e3c85af56714dbe31667cdf86ca3a77aad70dfd4c0391c50ee76b8b4654c9cfd",
+        "sha256": "4193587d71bfa8e0ae33a1e02d2e23f0335305cd221fc7377bd6d8e12b17dc68",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.003.b64",
-        "sha256": "3bd5b282e410a75873637127d2098d3980d8f1b64e9d73fbba4f34dcc2882827",
+        "sha256": "b4eabc9367e343df9e6fc50a862479b4354097e799d16de69a9825a00af79e37",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.004.b64",
-        "sha256": "3c308c573a089ac65461da4b7a664a2462df893b8956a8f28d97efe1a6bbeab3",
+        "sha256": "00277f516a4f2a86340b6377120879b13e3c1e30738e7224beef8d070afb733f",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.005.b64",
-        "sha256": "ca861db638ad1c63fcb7d453a48cec9a1a45a58eaa7648231e55b4180a14d44d",
+        "sha256": "ba25ea2c9a74048a6975580c62c40b263d5fcf44cc95cdc585c26cb688154ae5",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.006.b64",
-        "sha256": "4a6c081e89fcb9aad395c3dbd9ad10904449aaff835abf5f3265203b523d1d0e",
-        "size": 265949
+        "sha256": "a2f71f063da08513bc376772bc83771705ad3f86d53e05604fd5ac6647ee88ea",
+        "size": 270554
       }
     ]
   }
