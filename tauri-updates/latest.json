@@ -1,11 +1,11 @@
 {
-  "version": "1.2.5",
-  "notes": "タスクマネージャーのRAM使用量をWindows純正と同じ取得方式に変更し、リキッドグラスとサンセットのカードぼかしを事前描画背景に置き換えてGPU負荷を下げました。",
-  "pub_date": "2026-12-17T08:49:16.382Z",
+  "version": "1.2.6",
+  "notes": "温度ヘルパーの診断情報をファイル保存方式にし、全画面表示を完全な全画面に戻してカーソル描画の対策を入れました。",
+  "pub_date": "2026-12-17T09:12:52.932Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTh1NEdEOU92M0NaZWUrQTM1UEZIVFRVaXhtN0hJSkZZRHBLZ0V5R29xNHVCQ0xjMHU2R0Zaay9hamdicnhJOTBnSjNXUGYybG5ETDUxYkhnRnFVYzl6VnpmT2d2OGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk3MzU0CWZpbGU6U2lkZSBQYWRfMS4yLjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi41CllZVEZ4NGt1M08yUldDdTRKYmI4VG83SFdDSnlKbFQyK2wrQXZibjZTcTZETjRPT1liMmJxMjZPRXJMMVNQd3hIZk9tVnEwN2FKek9EalNHbzdjM0RBPT0K",
-      "url": "https://muse.ai/files/1461560177049677/1860323475109171/hn0cjagpidkimexeo2tzjb55/Side_Pad_1.2.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTh1NEdEOU92M1BUV1dSSDgyV05uVitZSGE0MkNBaUs1K1pFV3h5b0dIelJiTnZkMjdxQTNnaEpyYjRPenpQSElEakQxNFhyUzY5Z3k0YURvenZ4RzkxZU9sRXczcWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk4NzY4CWZpbGU6U2lkZSBQYWRfMS4yLjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi42CkpwSFVYK2pIRGNpeUlOZDByNUNKZW1MU1djRDg5M2ZoOWZnQ1BUN2JpanBDKzY0NUdJZXR4V1JmQXIyTDBFaldmbDVNN211S3g2a1E1dmd1WnM4VkN3PT0K",
+      "url": "https://muse.ai/files/1461560177049677/29034572482886991/h26qfscwlrrn4ghu4b2amvgt/Side_Pad_1.2.6_x64-setup.exe"
     }
   }
 }

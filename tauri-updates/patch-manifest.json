@@ -1,41 +1,41 @@
 {
-  "version": "1.2.5",
-  "notes": "タスクマネージャーのRAM使用量をWindows純正と同じ取得方式に変更し、リキッドグラスとサンセットのカードぼかしを事前描画背景に置き換えてGPU負荷を下げました。",
+  "version": "1.2.6",
+  "notes": "温度ヘルパーの診断情報をファイル保存方式にし、全画面表示を完全な全画面に戻してカーソル描画の対策を入れました。",
   "installer": {
-    "fileName": "Side Pad_1.2.5_x64-setup.exe",
-    "sha256": "f88eeb1a5767ad2f90a916e9b1c35eda36aae5ad873f1c8a357e57a6106cd501",
-    "size": 5443847,
-    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTh1NEdEOU92M0NaZWUrQTM1UEZIVFRVaXhtN0hJSkZZRHBLZ0V5R29xNHVCQ0xjMHU2R0Zaay9hamdicnhJOTBnSjNXUGYybG5ETDUxYkhnRnFVYzl6VnpmT2d2OGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk3MzU0CWZpbGU6U2lkZSBQYWRfMS4yLjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi41CllZVEZ4NGt1M08yUldDdTRKYmI4VG83SFdDSnlKbFQyK2wrQXZibjZTcTZETjRPT1liMmJxMjZPRXJMMVNQd3hIZk9tVnEwN2FKek9EalNHbzdjM0RBPT0K",
+    "fileName": "Side Pad_1.2.6_x64-setup.exe",
+    "sha256": "ebd5b7e7bddda452473b5c7d9a44b8e1c3815f0b687fe88c27c4a631f32f59f1",
+    "size": 5459936,
+    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTh1NEdEOU92M1BUV1dSSDgyV05uVitZSGE0MkNBaUs1K1pFV3h5b0dIelJiTnZkMjdxQTNnaEpyYjRPenpQSElEakQxNFhyUzY5Z3k0YURvenZ4RzkxZU9sRXczcWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk4NzY4CWZpbGU6U2lkZSBQYWRfMS4yLjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi42CkpwSFVYK2pIRGNpeUlOZDByNUNKZW1MU1djRDg5M2ZoOWZnQ1BUN2JpanBDKzY0NUdJZXR4V1JmQXIyTDBFaldmbDVNN211S3g2a1E1dmd1WnM4VkN3PT0K",
     "parts": [
       {
         "path": "parts/setup.exe.001.b64",
-        "sha256": "42d408eea5e240eb66728c3373b25621e71a0c637714e615dcc0603b20b3cb50",
+        "sha256": "236b85063c7c0aa80c71be836bd9dfff6ed9954af8e7ef652bb14ef33ad49be7",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.002.b64",
-        "sha256": "acc3e42a8d4391dd4fca64697f7c04f8a2a3212c9cbb1fc5c1732a6676274fbe",
+        "sha256": "b41fecec938d73d1617ae893e8b2271bc2fdb61df93dca8cc72100801ddd88c5",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.003.b64",
-        "sha256": "858109f78e11e9b214881dce55fe0ef2c9a34ac2ff97e2ed3ced933a77b64658",
+        "sha256": "3c829917100c4103f33fc55d972f5069e8ebab7f5fc30058f74a248d84050973",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.004.b64",
-        "sha256": "c4facfce6cf7084178697227209c49b116706b3e0962463095dc69435f003233",
+        "sha256": "084dc031d66fc2bd76ce4f370dc88a4b217886cd210dc714da93a353915dd2a1",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.005.b64",
-        "sha256": "accdc0d4c46207ee3eb6b53262d6bc3247bad0a32acff27606095aa4c39c990b",
+        "sha256": "28b5977a1dec088912870122ea4c86ada0d922fcd6a6512a8b50d7a0a92c9c50",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.006.b64",
-        "sha256": "e2fcd77ddaff5af22b2e0b4552b1858431017d5aa969c9c56709c88567b42f31",
-        "size": 200967
+        "sha256": "218a70b299e8bfe509a38b3da64895978800921735867a5d22574e0c0bc8e5ed",
+        "size": 217056
       }
     ]
   }
