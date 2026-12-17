@@ -1,41 +1,41 @@
 {
-  "version": "1.2.2",
-  "notes": "起動時の更新確認でエラーダイアログが出る問題を修正し、タスクマネージャーの数値計測を正確化（上限廃止）し、全画面時のカーソル描画を修正しました。",
+  "version": "1.2.3",
+  "notes": "タスク数値をWindowsタスクマネージャー定義に統一（ネットワークはTCP Mbps表示、温度ヘルパー再登録が必要）。GPU負荷の無駄削減（入れ子ぼかし撤廃、カレンダーホバー集約、天気/ビジュアライザー描画削減）。",
   "installer": {
-    "fileName": "Side Pad_1.2.2_x64-setup.exe",
-    "sha256": "ef62cbabf97707dbbc0f02d708680aeb2ee1b75d213061fc65737b4ef4891794",
-    "size": 5424995,
-    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTh1NEdEOU92M0QzdFZHUzBZMDRyUGc0WWRsY00xeVZubU81QUp6a1RkcjIzV25ZTGl6V05NdVUwU1g0MnVGMW0yOXJmQ29pNkl5UkRSSW8xeFZnMEwrazFud0k3R0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDg5ODQ5CWZpbGU6U2lkZSBQYWRfMS4yLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi4yCndvdUFLd0o0dGYvdEhaTFpRc3hGMm5lWnpXaWVGYlFZNGZ6bkVZLzI0Qk4veGVBN1p5M2QyaDVwMjR0UXpjcFlVWlMxMUg2MTk2alRIaVdsSFpmbkRnPT0K",
+    "fileName": "Side Pad_1.2.3_x64-setup.exe",
+    "sha256": "d7350f6a4017ad36f3df8a4a14939c22e0100a782d03dd5b5e8719491fc4faec",
+    "size": 5436320,
+    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTh1NEdEOU92M0pqcU5NQnRYVWdzdVJHcUo1MWRuazVSY3V5V0tOTXBLUWZqbXozT0NaWXRnLzlGYkRGSmdrdHNIaVprc2oyYmVRb0tyQlNabzdyNXFEaFZQN2J4cUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDkyNzk3CWZpbGU6U2lkZSBQYWRfMS4yLjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi4zCmdCVDBONjlNSGttc0lpN1hpWFJYYjNhcnRmajZOM1N1S3pHVkxtZHcrYnlrOEUyalFWV0Z4bE5xRDZJK2JnTlltUUNzVFVYM1dBZmJSOFNWVEllMEJRPT0K",
     "parts": [
       {
         "path": "parts/setup.exe.001.b64",
-        "sha256": "a3260350316abdb00a525df5de30ac845318975b8fa03c604efc6044eebe7225",
+        "sha256": "f50983a131ad093fe6708de9fb5c03600fd0bfcfa3fdb2611982e2c1c3bf2ebf",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.002.b64",
-        "sha256": "ed03601026a15f27b8e1e195a3965890cd6410a2319e9f70501cbe86e16cee30",
+        "sha256": "62811122cb50403082982ed12cad3cdf899ca2ca9c6263e5cb6b036a65773b3a",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.003.b64",
-        "sha256": "2c29e39991f5c3f95f86ccee3491661ca52a98f7530127415df4e55d01c37b06",
+        "sha256": "4059de4da82cabe4112b5443c7b8f981870fe41ca0c337fa98e0b5fda0e0f270",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.004.b64",
-        "sha256": "eab45487b67e543b040868e409d9da463438a2085899f2cbf632026cc8060cc3",
+        "sha256": "da5bbcfe7b1074a3900d6bdf7e5f00ab1df16ec94b0442cd1e1ade13deea7b56",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.005.b64",
-        "sha256": "33f8175bc9a69e8329f95b33b26b0e37c4dfc9289bb6bd1d5710fadfdf93f154",
+        "sha256": "fc514671abfb5952020ae52c64b175f1aeebe3f82a01c87bb1e3837585febb5d",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.006.b64",
-        "sha256": "a8da0af5f5c2f8297f22b56913f45ce6a6412720cccd3d1b5cc9d0c5fa2ee0a2",
-        "size": 182115
+        "sha256": "c3af46450e6df67db1f470aca58b4d478c674bccd320994a9f83ab2e50c86f73",
+        "size": 193440
       }
     ]
   }
