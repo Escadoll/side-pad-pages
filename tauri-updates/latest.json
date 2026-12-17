@@ -1,11 +1,11 @@
 {
-  "version": "1.2.4",
-  "notes": "更新パッチ適用時に項目が見つかりませんというエラーが出る問題を修正しました。",
-  "pub_date": "2026-12-17T08:04:03.155Z",
+  "version": "1.2.5",
+  "notes": "タスクマネージャーのRAM使用量をWindows純正と同じ取得方式に変更し、リキッドグラスとサンセットのカードぼかしを事前描画背景に置き換えてGPU負荷を下げました。",
+  "pub_date": "2026-12-17T08:49:16.382Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTh1NEdEOU92M1BWQm53SGJ5cUt2K3hmM25KOHVNaGdXTUh0RTBzZGVuS1Z0SmhGZWM0OVdvUXEwMGw4NW56UHU1RFFxNStHWC9hZC9FckF3OTJQeGVNajJDcEZzV2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk0NjM3CWZpbGU6U2lkZSBQYWRfMS4yLjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi40Cm1GcWZiUklKbkErcGlwdmZ3M2hHQ0w5MjFmc2gwekxCa2Q3a214cm1aSjZQUEJQc28yOGRLZUhsN0VaamFMNWFSTldYVW9yYmNxUGJrOWxwU3lqU0FnPT0K",
-      "url": "https://muse.ai/files/1461560177049677/1671591848039051/oq66vy6ylpg1ap8rivao5ji6/Side_Pad_1.2.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTh1NEdEOU92M0NaZWUrQTM1UEZIVFRVaXhtN0hJSkZZRHBLZ0V5R29xNHVCQ0xjMHU2R0Zaay9hamdicnhJOTBnSjNXUGYybG5ETDUxYkhnRnFVYzl6VnpmT2d2OGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk3MzU0CWZpbGU6U2lkZSBQYWRfMS4yLjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi41CllZVEZ4NGt1M08yUldDdTRKYmI4VG83SFdDSnlKbFQyK2wrQXZibjZTcTZETjRPT1liMmJxMjZPRXJMMVNQd3hIZk9tVnEwN2FKek9EalNHbzdjM0RBPT0K",
+      "url": "https://muse.ai/files/1461560177049677/1860323475109171/hn0cjagpidkimexeo2tzjb55/Side_Pad_1.2.5_x64-setup.exe"
     }
   }
 }
