@@ -1,41 +1,41 @@
 {
-  "version": "1.2.15",
-  "notes": "Window to Visual hosting試作を戻し、従来のwindowed hostingへ復帰しました（ランチャーのドラッグ並び替え復旧）。あわせて全画面のはみ出し方式を試作として組み込みました。はみ出す辺は設定画面「ウィンドウ」で選べます（既定は上以外）。",
+  "version": "1.2.16",
+  "notes": "全画面をはみ出し方式から隙間方式へ変更しました。既定は下端8px空ける形で、空ける辺と隙間のピクセル数（1〜32）は設定画面「ウィンドウ」で選べます。",
   "installer": {
-    "fileName": "Side Pad_1.2.15_x64-setup.exe",
-    "sha256": "5deada25fadc71e2cda78944d7cce7f806e2a1a4b6cdf8ba43eeb78db1235417",
-    "size": 5516885,
-    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTh1NEdEOU92M0tCNkdHVG4wVVVMTk4wTW1kNGNYNU9YVnAyZ1FlYXdoVHNpWDB2b1UxbVQ2Z21lWlFxOU5ldWZGM1IxM21IOEthck9jbnhHK3NLelIrUngzVzdhTlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTU4NzczCWZpbGU6U2lkZSBQYWRfMS4yLjE1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuMTUKV256b2hIamIzOFZTLzNmY2ZWLy80M1FTWmVFeHJxd0hEYnFYQ21TSGJ6QmJyWHhLb0tWaDcyODJyR0VON25oTDJXQmlvYzdja1JrYTlnV2dPQXhaREE9PQo=",
+    "fileName": "Side Pad_1.2.16_x64-setup.exe",
+    "sha256": "ad3d695d8a0090d932c3ae8ec2ff2dbfaa6f178b0a2fbec99051bdc2d65b7de2",
+    "size": 5515646,
+    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTh1NEdEOU92M0JnT3V4VEdGbUlGZGFqQjdramxodzJlZzR0dTV1V3J3L1lnYjhIMDNDZWFyTFRTamhuUDNPbVhVRDJ0MFZJYXNkcDVndHlUNStaWGV6Ulg0TnowSGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTYwNTYyCWZpbGU6U2lkZSBQYWRfMS4yLjE2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuMTYKQjhJV1BHT0MzeFh0MGJDdm9ORUwycHFqbnZCTmViUzFwRURWMThSNkk1QjQvSzFCT3Vjd1dDRnJUc2dQdlRGaUhNT0JLNVpLSG1YQXpqdm5IZjdjRGc9PQo=",
     "parts": [
       {
         "path": "parts/setup.exe.001.b64",
-        "sha256": "8024f4281edcba097bfde15d6d960f1d4907b285ac6bbebd47488addae3f402a",
+        "sha256": "cc2e62f9d446672d23b9bb2903da710c436bb73c0b7b7f8cf79710e3beac0167",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.002.b64",
-        "sha256": "005792eb80c681d254935c153b8f196b5d44473b78f9fbd22130f3a1e8bbfb79",
+        "sha256": "69fe8ae1d4497cbc067b06edef0aac0e07aeb743547f2bf6dc6cad1f8ebf03a1",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.003.b64",
-        "sha256": "751f77cdde5a7c0dc4093f34899260d07699529e51ba001cc9928d34974898c1",
+        "sha256": "70cd462a145890b03a2adb385b837f3f7060d694d054ecfe0b178cc611a3b002",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.004.b64",
-        "sha256": "af133a90fbdf756ef9e3c481b7aa1757300d6abb3168e0597f409b125c66822b",
+        "sha256": "48858d41914986d178def49b0ac5a1be0fd9bddfc30f896fc57905dcd4a2845c",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.005.b64",
-        "sha256": "127cc3cb9ee294b76cf9f61aea7d253c037db57f2f430132e4a7066c2fb8561a",
+        "sha256": "7f4ceb14979dc26b576a1e14b370483e2dbeda514302cda386a7c432f1667d26",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.006.b64",
-        "sha256": "14ac6d2cdf22ff95f316a9dbbbef8d9058d37beaafb800e3e55eefcb4fbdc4b1",
-        "size": 274005
+        "sha256": "f9845cb70f056afb003de06d6b47b87fc8ce25a8ebcc7befce38802693f44da0",
+        "size": 272766
       }
     ]
   }
