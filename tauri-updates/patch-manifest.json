@@ -1,41 +1,41 @@
 {
-  "version": "1.2.20",
-  "notes": "オーディオミキサーの音量調整ラグを解消しました。最初の入力は即送信し、ドラッグ中は40ms間隔で最新値だけを送って追従します。マスター音量の高速経路、保存の後ろ倒し、定期取得との競合回避も入れています。",
+  "version": "1.2.21",
+  "notes": "Spotify再生中の曲にお気に入り追加・解除のハートボタンを追加し、前へ／次への左右に前後の曲名を表示します。権限が増えるため、更新後に一度だけSpotifyへの再接続が必要です。",
   "installer": {
-    "fileName": "Side Pad_1.2.20_x64-setup.exe",
-    "sha256": "fa147e01fe2931f45ae87459fd1638020b66b6fe86acbab4befd3ceca9ab094e",
-    "size": 5528830,
-    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTh1NEdEOU92M0llVnh6Yk9IWTlGeHVsc0VYU1ovejFzNVBmWGZvMWVvWEtJR0dMM1JuQjlnNUVTTk9nVE4rY0VmOFB1a3Nld25uSzlRQXdwUXNWM0IwVWUyekZzMXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTgzMjYyCWZpbGU6U2lkZSBQYWRfMS4yLjIwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuMjAKZTVMcDFTanQ3WmpDVzFzb1ZYcXNPcWpZb0phQ0tQMHlZQkNuYnJmYWJpNmt4cDNQN0JBYThCRUE4eEpYVXk1RUhyWlVmKzVWRllSS3ViU2FhWTZmQ0E9PQo=",
+    "fileName": "Side Pad_1.2.21_x64-setup.exe",
+    "sha256": "902e8d3ed32a39da17036777e4a0240309481d50ffcb223f03b21816aa1b2abc",
+    "size": 5535283,
+    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTh1NEdEOU92M0N1L0pNOTNBU3lpdHM4VnYvbTR0eGsvTzNURWdxQjBWRkJYVy9HM05ZQTZ2U2FST1VxcVZEczZRQ3ZOWDJRWWxXL2x2ZTlVRll4SzBWTG5aMTFZUFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTg1MTM2CWZpbGU6U2lkZSBQYWRfMS4yLjIxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuMjEKUi92emNyM1pvand1Z1VZL1lNUW14bHZldUVHSW03bEJ5UVRyVDlGa3hKZTVWdlNqUk96VFhWN1dpQmVrZjhKWi8vWTVsTEkzU0lWbXNLU3FiUVY5REE9PQo=",
     "parts": [
       {
         "path": "parts/setup.exe.001.b64",
-        "sha256": "2b067f8ee101c068b6b7affd4f9cc4b02e42a73fad3fb0e57be746cb99da0065",
+        "sha256": "bbb519817b1e8fe0dea0f78aedb9acb8f0ef131f91a857410ec81edf538561fb",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.002.b64",
-        "sha256": "0b0bd87045c77ac7df7182a6b6d0e44c7400f59ff5c20b741665b5e0e03dd622",
+        "sha256": "744552e6e57cbd11de7f6e023a6cce5b555b21dfb65ed764603cd88b12889808",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.003.b64",
-        "sha256": "c2beed45bd02f072d715bb4a4a8feb8a06b978d9754d5d3958d2de51b4d37c81",
+        "sha256": "6be5ff9930e359adff027e00009a05563576d2d2c1b5fcc5736743e715ab165b",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.004.b64",
-        "sha256": "66b2a72c6db542a7d36c5669a21bb66746b68484ca1ed0061aba55db20f1436e",
+        "sha256": "3e2494ed81a4049358ba8f0e5031a4aae033d8a7352c6c6b8a223ae99e83a170",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.005.b64",
-        "sha256": "f7eed5f34cd0987682aa37da3cd4fcf0d7f1fdbfba0de80b763c66c2ee035ce9",
+        "sha256": "9ea45a31f2842942cf902e32a58a8d909b93efd283cba6fcd9d6e0ef10bc5c71",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.006.b64",
-        "sha256": "b23ce8090468e8e9b19eadce2c0656bd9217f8960f752fb6e13a1509861ea116",
-        "size": 285950
+        "sha256": "ee9ccd7bfcb5ffce6b9941eeba53ed452013e68186fc337435452a964a0ace43",
+        "size": 292403
       }
     ]
   }
