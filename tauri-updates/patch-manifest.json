@@ -1,41 +1,41 @@
 {
-  "version": "1.2.17",
-  "notes": "アプリランチャーのドラッグ並び替えを修正しました。並び替えをポインターイベントによる自前ドラッグへ置き換えています。ファイルのドラッグ＆ドロップ登録は従来どおり使えます。",
+  "version": "1.2.18",
+  "notes": "カレンダーとアプリランチャーの右クリック機能を復旧し、WebView2の既定コンテキストメニューを抑止しました。ランチャー並び替えの感度も調整しています（開始しきい値3px、最も近いタイルへの幾何判定）。",
   "installer": {
-    "fileName": "Side Pad_1.2.17_x64-setup.exe",
-    "sha256": "b6f1f87ed6dd3ba98ca31ee4ca25fbd38969e172984529d523329d477e4a0a8b",
-    "size": 5519545,
-    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTh1NEdEOU92M0JOZnhWV0JabnhCWXQ4UzhNM3NJOVpBcE9kamJva0MvVzVmelRMeUw1Y0gxOWVsdVBOQXNEdk5DWUROaTBXVG96Kyt0dVo3Vysxa0dHbVdONXVzamdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTYyMDM5CWZpbGU6U2lkZSBQYWRfMS4yLjE3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuMTcKYmZVdVYzRzVSN1BDUmF5V2cyRkthNzBETlMvdDVUL1ZhSjZldUZsTFlLT2wwSHdNSlE4SEllbjI5dHdGQ2pLV1BXN3hEREpSbThTdzdaWTByM2YyQ1E9PQo=",
+    "fileName": "Side Pad_1.2.18_x64-setup.exe",
+    "sha256": "e2756ef89d2b2796303823ea985965d0c1f31347688d5613669da66be1f51553",
+    "size": 5521538,
+    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTh1NEdEOU92M1BtNStJaDNQSW1JTCtnWFp3V3JCODVmeHI0M21RV1ZtWU9OZWs1OGRkMGppemNNRUZCUXkxMGVoYTBaSEZ2R0hkSFRaK1pCbjY4RlFBM084ZUtsMWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTYzNjU4CWZpbGU6U2lkZSBQYWRfMS4yLjE4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuMTgKZFdUZUpFc0x6elZKYVJaczM3L1NEc1FnQ1dhcENuN2tuRU5IN2prMWtNZ3djRkQ5Z1FEWUU2N2xYNkpuN2VJUHlvMlNEdkVlcHFDMm41UVVjVUdPQXc9PQo=",
     "parts": [
       {
         "path": "parts/setup.exe.001.b64",
-        "sha256": "2c0bd6b1c5aaa3df2844bdb434be64b9ead74a948fa1566f2d14d4d1acf43663",
+        "sha256": "9e3e18cceb37b7ae35ce6c3627b51a0553b87fb9479b05c57b1c349f836890ed",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.002.b64",
-        "sha256": "45b0caf20871e42de5b94823d098ea6a793df54c010f1b080efd4c7db191f66f",
+        "sha256": "3b4cccd43d2205b1875dc3e826d4fc8c22f37c2f95fc69ae598d1d1989a0d061",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.003.b64",
-        "sha256": "3c00585c32b74de8385c1dcda9683b6fec37a5f6cad9dc9c807270e0ca7c1c5e",
+        "sha256": "d5d481f60efbcf7913ad7afde053b697a4b46381ca34dfb4c16ab209891f288d",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.004.b64",
-        "sha256": "c715cfb9f129c5f9680b5dae4ca328d03cb72b6a0fd0a6ea4d49deca3efacc34",
+        "sha256": "fd67afbb99aefa35e0b4b7896b981b00c2162e0891bb03eb37453883aff9cf6e",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.005.b64",
-        "sha256": "d8a894b1da03abef61285f1e24fffdb501b38eb0af8f3fc967caf61d215d79c0",
+        "sha256": "4f3a3706c908db8833d760fa0b71b59cf72dd4dbb73d9c0177b5f1abf6493750",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.006.b64",
-        "sha256": "810379ec8286c52d5ef94bde7b7af03f0c5e66a7abab498b07959b62f1c9879e",
-        "size": 276665
+        "sha256": "34880f119421dff031f6fe71e14aacf519d4d1fca7ed393eab9fba30f196b25f",
+        "size": 278658
       }
     ]
   }
