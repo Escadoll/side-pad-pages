@@ -1,41 +1,46 @@
 {
-  "version": "1.2.22",
-  "notes": "アイコンを新しいデザイン（白線・透過）に差し替え、全画面でタイトルバーを隠す（上端ホバーで一時表示、Escで解除）ようにし、Spotifyの前後曲名のラベルを消して長い曲名が流れる表示にしました。",
+  "version": "1.2.23",
+  "notes": "Phase 1〜3: セキュリティ強化（昇格タスクSHA-256検証・ランチャー許可リスト・SSRF対策・POSIX kill安全性・unsafe修正）、省リソース最適化（ビジュアライザー休止・ポーリング改善・二重blur削減・HTTP接続再利用）、および安定性・アクセシビリティ改善。",
   "installer": {
-    "fileName": "Side Pad_1.2.22_x64-setup.exe",
-    "sha256": "c42b7741dc5997ab27b6fdafd4322483cbed318be6cb825bc0aaeebc93150baa",
-    "size": 5378420,
-    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTh1NEdEOU92M00xTUVzQllRdVdjVVh6VmdvSGlESHdES1MxTUhpT0UvZ1d0OWlxcVBVR3VSSnYyRmtIdDhtSUc5K3FuYnBFQWlUY3JUMVYrRkdRKzFZTGtvblFpR0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjYwMTc0CWZpbGU6U2lkZSBQYWRfMS4yLjIyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuMjIKMnpmcXJqOGJwVGttSHkwbGNNd1Zac3ViTDNYYjBEamRGb1VIRGlWOUwrd1NNNThscTZ0RmJrQ0gxbTluSnJONUlWUTYveW1XRjlaN0p1d3M2WjRIQXc9PQo=",
+    "fileName": "Side Pad_1.2.23_x64-setup.exe",
+    "sha256": "8324925744e2e41573ba1b114077177745bc25cb6d26d6d0ac545e2e59bea492",
+    "size": 6941820,
+    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTh1NEdEOU92M0xYcjJRM0xoOHA3Rndzd3dKbklrVDYxVkgrY2Z4YngrOEllMFZYL21rWmFmc1dmajIwd0xsUDVCQjlMV1JNWjZZTzVVUzZINlB4bUlwZS9UeXYrRXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTUwNDc4CWZpbGU6U2lkZSBQYWRfMS4yLjIzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuMjMKSmNtWFQxdWNvaEhxbVhobmhzYUVFa25vSGZ5VlkwdDUwNlVYeE9uYVFHNjJLNkxGaGsxbHNYalRrbHB1RnV0UXlaZVlocEdMYnpXY1BTZTRKNjdHQ2c9PQo=",
     "parts": [
       {
         "path": "parts/setup.exe.001.b64",
-        "sha256": "7e50f786cc4042c2caed28b6f1f20043e74eb9eca5b1fd34daa3ec3c2a4e7e44",
+        "sha256": "a143783285ebd73e584abb3eba4c79f08875aea3127c4d2ba5b8af209f92beea",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.002.b64",
-        "sha256": "0a419c12405fb67eab9bcbf9a9104edca4881cc2bfac4be7176771d95e6b643c",
+        "sha256": "6b3c452e6f139ceb67a828d34fdd44815b7d41de346134c4aa77ce62be1afa77",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.003.b64",
-        "sha256": "ead0be64182e6f2d0a368310076dbe8cba3ff28cb79d324b91d0951753599c3c",
+        "sha256": "18e376ddd3df81923f595a540cf5a4c785f7061a7d1757e6074a40a51be962ed",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.004.b64",
-        "sha256": "1bed1c7ed7683323b595ce20aba2bbf1333fe8121ce637fa028e5e279f730de8",
+        "sha256": "5b5e46d9d539af99ec12b146f67fe5fe93a9c910290da741d7d2563595104671",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.005.b64",
-        "sha256": "37259ffc402c2e56ead6cfe1f46dec203a232dda7044e4f7fe410047a8c6b28b",
+        "sha256": "1bd31467dabb7e4c278f0d8b1853705958111382977c9c44cc4eb0d2ab878eb3",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.006.b64",
-        "sha256": "409a4da8c925301fe48c6323e2fe7560cfc20dcf8ee701c9fddd6424132f9cff",
-        "size": 135540
+        "sha256": "15fc4f5628ebad1dc1034da5f0a6569ebe793e689c360e33976203c6c5578a53",
+        "size": 1048576
+      },
+      {
+        "path": "parts/setup.exe.007.b64",
+        "sha256": "5aa391b891e17e374fe321422d631bb7e538cf686d79e865c2f51d973b426bc1",
+        "size": 650364
       }
     ]
   }
