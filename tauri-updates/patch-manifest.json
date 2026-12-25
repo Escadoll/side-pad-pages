@@ -1,46 +1,46 @@
 {
-  "version": "1.2.25",
-  "notes": "全画面カーソル対策（C案）を既定化: exact（隙間ゼロ）＋ --disable-direct-composition、ネイティブ<select>2か所（出力デバイス・カレンダー繰り返し）の自前ドロップダウン化、天気カードのCSS mask-image廃止＆Canvas内キャッシュ済みdestination-in化・リサイズ時即再描画。切り戻し用に隙間設定と環境変数切替を維持。",
+  "version": "1.2.26",
+  "notes": "WebView2描画方式をstandard（DirectComposition有効）へ戻してCPU負荷を低減（実測6.2%→1.1%）、全画面はA案（親ウィンドウは100%で隙間ゼロ、内側のWebView2コントローラーのみ下端1px縮小）でシステムカーソル正常と低負荷を両立。",
   "installer": {
-    "fileName": "Side Pad_1.2.25_x64-setup.exe",
-    "sha256": "9f61481e9e631dd4be37310f0f8b8a173518098b75171f759176e6fa61198283",
-    "size": 6936941,
-    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTh1NEdEOU92M0h6YmFqUG5OUUdLMVFrci8xZ2FtZmtrRU43U2E1dGY2blNJb3haM1N5MnRBTDB6V1I5bWFkeHRyVEtnblhrUGxyQzRuRFQxTEU5NkM3QWNvNHVoVmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM0MzIwCWZpbGU6U2lkZSBQYWRfMS4yLjI1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuMjUKdXN3bHNrZ0tFZGlNa0dnYjhtOUJwRWdEN3ZtdDFUZWRDbXlvemViMnIyTU42dVhZUDlraWFBdHUwRElCOWVyTTZMYWdMWkkranRmRkJBR1c0TnhxRGc9PQo=",
+    "fileName": "Side Pad_1.2.26_x64-setup.exe",
+    "sha256": "29f29ac19d00bb74af189718953d6c82f9b85829ad8e16effef95ece6ee8fc8e",
+    "size": 6935946,
+    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTh1NEdEOU92M0huWFdYRzBlSHZkZWNMc2pWUVA1R2ZwNktyY29DSFpLbThXKzFsMzRMWCtFYU8vVm9zNm5iSEYrbm5GL1lCejNsd0V0MjIySTIrQnVzQ0prbGh2dWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTYwMzQzCWZpbGU6U2lkZSBQYWRfMS4yLjI2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuMjYKSUMwY1Y3UERJV1NBY2F6N1gyU0lmazdSQlVOMTh0UVlPNWczalZQTnZPYThIZEtxMjBJWEUxdlNJNjlUcmh1b1lLL0tPNFd4QWxVZURJRlFDS2xWRGc9PQo=",
     "parts": [
       {
         "path": "parts/setup.exe.001.b64",
-        "sha256": "d9be31e2230ea4c0f3489ba710b5e431a02db464bf2bdb5beeccd870969ab1bd",
+        "sha256": "7a4565243dec7a9b79a885f4b4d48ff50fb6d359abfc02ab1987f94c9fe4e77a",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.002.b64",
-        "sha256": "2547e4304bf53c397347b90f3cb18039f01e6b27ba32654b27ced24c4a2d23c8",
+        "sha256": "8a0d9972648d28ab83f0f8ffcea97ed87517b86b60227017710d10fb43eb7def",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.003.b64",
-        "sha256": "0ab8a9fcc8ae8f743c9443571ac0ff465c7843bf48355595bcf147f998d56de5",
+        "sha256": "a87871d0bd5c407cf301a039e7605c0911655c93ccfabe71d2e63865071b9a5e",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.004.b64",
-        "sha256": "1634b58ae28a574dbd318c242bf3dad4ed984c98ea0a3316d5ed248d47290bfa",
+        "sha256": "1a121851f6e39f0d91617d6c5a1b3ec844bd91eb238fe7e5c8e2b52262524d7e",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.005.b64",
-        "sha256": "6226db54bec50285f09b15c1820f710d1f4302f1d710f50476e3b4f3d5fca750",
+        "sha256": "6024b93dcb270163f049d869c4ab03a1e84e835e49d755eec3aca15d50a3539e",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.006.b64",
-        "sha256": "34cda4be755b50686d6574320b33258e2055e11596867c40d8c839148d0a0eaf",
+        "sha256": "2fd18629f3dc7d83388f0272b1d00deb6afdee6a08c787bf77a17537b5d41896",
         "size": 1048576
       },
       {
         "path": "parts/setup.exe.007.b64",
-        "sha256": "4cbff1f26bec0f0160b7ff31095b401edb3a9d712a1ab6e850c7d357efc3e7b7",
-        "size": 645485
+        "sha256": "cf323cac44cc1e757073ed9477d0e349019a19fa05786784fb430a3adb9e557b",
+        "size": 644490
       }
     ]
   }
